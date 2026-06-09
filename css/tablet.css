@@ -1,0 +1,126 @@
+/* ==========================================
+   TABLET (768px - 1199px)
+   ========================================== */
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    /* NAVBAR */
+    .navbar .nav-center {
+        display: none;
+    }
+
+    .navbar {
+        display: flex !important;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+        padding: 10px 20px;
+    }
+
+    .navbar .nav-item {
+        flex: 1;
+        text-align: center;
+        padding: 15px 10px;
+        /* chỉnh lại border sau khi ẩn khối giữa */
+        border-left: none;
+        border-right: 1px solid #e0e0e0;
+    }
+
+    .navbar .nav-item:last-child {
+        border-right: none;
+    }
+
+    /* Infomation-personal */
+    .personal {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0;
+        padding: 0 !important;
+        width: 100%;
+        box-sizing: border-box;
+        align-items: stretch;
+        background-color: transparent;
+    }
+
+    .personal-item {
+        padding: 40px 30px !important;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .job-goal {
+        background-color: #F8F9FA !important;
+    }
+
+    .per-info {
+        background-color: #E9ECEF !important;
+    }
+
+    .per-info-list {
+        padding-left: 0;
+        list-style: none;
+        margin-top: 15px;
+    }
+
+    .per-info-list-item {
+        margin-bottom: 12px;
+        line-height: 1.5;
+    }
+
+    /* Job Information */
+    .per-exp-grid-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 40px 30px;
+
+        align-items: start;
+    }
+
+    /* 
+       Cột 1: Kinh nghiệm -> Kỹ năng -> Sở thích
+       Cột 2: Hoạt động -> Học vấn -> Ngôn ngữ
+    */
+
+    /* CỘT 1 */
+    /* Kinh nghiệm  */
+    .per-exp-grid-container .per-exp-section:nth-child(1) {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    /* Khối Kỹ năng  */
+    .per-exp-grid-container .per-exp-section:last-child {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    /* Khối Sở thích */
+    .per-exp-grid-container .per-exp-section:nth-child(4) {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+
+    /* CỘT 2 */
+
+    /* Khối Hoạt động */
+    .per-exp-grid-container .per-exp-section:nth-child(3) {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    /* Khối Học vấn */
+    .per-exp-grid-container .per-exp-section:nth-child(2) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    /* Khối Ngôn ngữ */
+    .per-exp-grid-container .per-exp-section:nth-child(5) {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+}

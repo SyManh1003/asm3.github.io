@@ -1,0 +1,109 @@
+/* MOBILE VIEW */
+@media (max-width: 767px) {
+
+    .banner,
+    .banner-img {
+        height: 250px;
+    }
+
+    .banner-title {
+        top: 50%;
+    }
+
+    .banner-title h2 {
+        font-size: 24px;
+    }
+
+    /* Navbar */
+    .navbar {
+        display: block;
+        padding: 15px 20px;
+        background-color: #fff;
+    }
+
+    .nav-center {
+        display: none !important;
+    }
+
+    .nav-item {
+        display: block;
+        padding: 8px 0;
+        margin: 0;
+        text-align: left;
+        border: none !important;
+        font-size: 16px;
+        text-transform: uppercase;
+        color: #333;
+    }
+
+    .nav-item i {
+        margin-right: 10px;
+        color: #199CDB;
+        display: inline-block;
+        width: 20px;
+        text-align: center;
+    }
+
+    /* Thông tin cá nhân */
+    .personal {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-item {
+        padding: 30px 20px;
+    }
+
+    .personal-item h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    /* Thông tin kinh nghiệm & Học vấn: Về 1 cột dọc*/
+    .per-exp-grid-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .per-exp-header {
+        margin: 15px 0;
+    }
+
+    /* Khối sở thích chia thành bốc lưới 2 cột */
+    .per-hobby-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cert-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    .cert-item:nth-child(even)::before {
+        display: none;
+    }
+
+    .proj-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .proj-img-wrapper img {
+        height: 180px;
+    }
+
+    .social-item {
+        margin: 0 15px;
+    }
+
+    .social-text {
+        font-size: 15px;
+    }
+}

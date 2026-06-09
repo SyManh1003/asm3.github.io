@@ -1,0 +1,36 @@
+/* LAPTOP VIEW */
+@media (min-width: 1200px) {
+
+    .per-exp-grid-container {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 40px 20px;
+    }
+
+    .per-hobby-list {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+    }
+
+    .cert-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hobby-item-icon:hover {
+        background-color: #199cdb;
+        transform: translateY(-5px);
+    }
+
+    .hobby-item-icon:hover i {
+        color: #fff;
+    }
+
+    .proj-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .proj-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+}
